@@ -461,6 +461,20 @@
   VrShell_Version: 210.0.0.374.539.1117771032
   SystemUtilities_Version: 118.0.0.19.661.741003517
   sha256: 75188ebbe4518b6e9e4a1aa436f843ed8ec63085e243e86fb52a78bc4ce993ae
+- name: q3s_xse_905200020401570
+  OS_Version: UP1A.231005.007.A1
+  Incremental: '905200020401570'
+  Fingerprint: oculus/xse_panther/panther:14/UP1A.231005.007.A1/905200020401570:user/release-keys
+  Model: Quest 3S Xbox Edition
+  Codename: panther
+  Build_Date: Mon Nov 30 20:27:58 PST 2026
+  Build_Date_UTC: '1796099278'
+  VROS_Build_Version: '210'
+  HZOS_Display_Name: 2.10.0
+  SystemUX_Version: 210.0.0.163.904.1127915774
+  VrShell_Version: 210.0.0.503.539.1128106058
+  SystemUtilities_Version: 118.0.0.19.661.741003517
+  sha256: 1a671d529884dff25b88ffb31f5439b7bd235c9b2f6466a011ac198dbba686a2
 - name: q3s_975580053900610
   Codename: panther
   Model: Quest 3S
