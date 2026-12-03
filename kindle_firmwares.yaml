@@ -2478,3 +2478,31 @@
   Model: KT6
   name: update_kindle_11th_2024_5.20.2.0.1
   sha256: 42d27fbd7a4d0c114feb12274886c4831d63af2265c73c25934aa4401d724532
+- Incremental: 4977890081
+  Model: KSC
+  name: update_kindle_scribe_colorsoft_1st_generation_5.20.3
+  sha256: f6aeb9bf3dc2a8c5f2a8257ff80189347f8e7c056598903698ac53f8d180f47c
+- Incremental: 4977930081
+  Model: KS
+  name: update_kindle_scribe_5.20.3
+  sha256: 1b4c06a211514a4385e0726d02ad0f73ea334c210ecccf82388a784a1e208c4f
+- Incremental: 4977950081
+  Model: KS3
+  name: update_kindle_scribe_3rd_generation_5.20.3
+  sha256: cee208aea1a54236a70b28c083d0d30f40146990131494d62a2c68c00865c11e
+- Incremental: 4977960081
+  Model: KS2
+  name: update_kindle_scribe_2024_5.20.3
+  sha256: db502baecdca6b88fce25887f5787c1ec7a7293e6bee4c183448d9bd396ee31a
+- Incremental: 4977970081
+  Model: CS
+  name: update_kindle_colorsoft_5.20.3
+  sha256: 51950389afd2d426220df2f7c40504958aee7b135395744bb5fcebc9be2e71c8
+- Incremental: 4977980081
+  Model: PW6
+  name: update_kindle_all_new_paperwhite_12th_5.20.3
+  sha256: d178101ac5dbd5f3571f12bf87b6480603f3ef37b385ddebd87e165b5f315b3a
+- Incremental: 4978000081
+  Model: KT6
+  name: update_kindle_11th_2024_5.20.3
+  sha256: c5d79557e8e2ac815fc1e403692ab2d838ee04fce4e26fb7f14b9687336ceb9f
