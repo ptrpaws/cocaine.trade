@@ -67,3 +67,92 @@
     - name: q2_userdebug-mar9th-2020.zip
       size_bytes: 1258957242
       sha256: 8ef8a5617f61714fc8807315dcc5a4c4383d0188a337b3419bbfd4f9e30a9b94
+- name: Quest 3 PVT 1.0
+  codename: eureka
+  version: v71 (reported)
+  build_date: '2024-11-19'
+  build_id: SQ3A.220605.009.A1
+  android_release: '12'
+  build_type: userdebug
+  build_tags: test-keys
+  avb:
+    status: mismatch
+    signer: aosp_test
+    mismatches:
+    - odm
+    - odm_dlkm
+    - product
+    - system
+  files:
+  - name: quest3-pvt1.0-v71-userdebug.zip
+    kind: Partition images
+    size_bytes: 1755682591
+    sha256: e656c406da7820a36f3ffe3a0811328d6fcbc3258f23653e312b47f187b95969
+    download: true
+  incremental: '50352750111100511'
+- name: Quest 3 PVT 1.1
+  codename: eureka
+  version: v71 (reported)
+  build_date: '2024-11-19'
+  build_id: SQ3A.220605.009.A1
+  android_release: '12'
+  build_type: userdebug
+  build_tags: test-keys
+  avb:
+    status: mismatch
+    missing:
+    - 'B: odm'
+    - 'B: odm_dlkm'
+    - 'B: product'
+    - 'B: system'
+    - 'B: system_ext'
+    - 'B: vendor'
+    - 'B: vendor_dlkm'
+    mismatches:
+    - 'A: odm'
+    - 'A: odm_dlkm'
+    - 'A: product'
+    - 'A: system'
+    - 'A: system_ext'
+    - 'A: vendor'
+    - 'A: vendor_dlkm'
+  files:
+  - name: quest3-pvt1.1-v71-userdebug.zip
+    kind: Firmware partitions (repacked)
+    size_bytes: 1907486051
+    sha256: 9b04294e06c02fe234c0427732485e342aeb2f12801fdb5a642fc15d96890871
+    download: true
+  incremental: '50352750111100511'
+- name: Quest 3 PVT 1.1
+  codename: eureka
+  version: v66 (reported)
+  build_date: '2024-06-16'
+  build_id: SQ3A.220605.009.A1
+  android_release: '12'
+  build_type: userdebug
+  build_tags: test-keys
+  avb:
+    status: mismatch
+    missing:
+    - 'B: odm'
+    - 'B: odm_dlkm'
+    - 'B: product'
+    - 'B: system'
+    - 'B: system_ext'
+    - 'B: vendor'
+    - 'B: vendor_dlkm'
+    mismatches:
+    - 'A: odm'
+    - 'A: odm_dlkm'
+    - 'A: product'
+    - 'A: system'
+    - 'A: system_ext'
+    - 'A: vendor'
+    - 'A: vendor_dlkm'
+  files:
+  - name: quest3-pvt1.1-v66-userdebug.zip
+    kind: Firmware partitions (repacked)
+    size_bytes: 1922613080
+    sha256: 27d66a80b689d13547f4ed3da1ea2c670bb090e4afb40ce3038baaed01a4f2b7
+    download: true
+  incremental: '50105190000000511'
