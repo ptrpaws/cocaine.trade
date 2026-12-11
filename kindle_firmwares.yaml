@@ -2506,3 +2506,11 @@
   Model: KT6
   name: update_kindle_11th_2024_5.20.3
   sha256: c5d79557e8e2ac815fc1e403692ab2d838ee04fce4e26fb7f14b9687336ceb9f
+- Incremental: 4993390002
+  Model: KS3
+  name: update_kindle_scribe_3rd_generation_5.20.3.0.1
+  sha256: 26f3cd482bb3dc8dfb2b7e5dfc7a320df5c56cf04bba4efffd4bd0503403ff2b
+- Incremental: 4993400001
+  Model: KSC
+  name: update_kindle_scribe_colorsoft_1st_generation_5.20.3.0.1
+  sha256: b3309290f8f45c6de8ea22039d4414f48c0b22e4f2806b7af8d4992ff043ef96
