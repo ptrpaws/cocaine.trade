@@ -2097,6 +2097,20 @@
   VrShell_Version: 210.0.0.745.539.1147529127
   SystemUtilities_Version: 118.0.0.19.661.741003517
   sha256: 62a8ada5b7b7d6260c81caf99f61baf198068325bdfab806b4a80e7c42dd4c8a
+- name: q3s_4183210034000610
+  OS_Version: UP1A.231005.007.A1
+  Incremental: '4183210034000610'
+  Fingerprint: oculus/panther/panther:14/UP1A.231005.007.A1/4183210034000610:user/abl_signing_keys:release,amss_signing_keys:release,release-keys
+  Model: Quest 3S
+  Codename: panther
+  Build_Date: Wed Dec 30 15:29:35 PST 2026
+  Build_Date_UTC: '1798673375'
+  VROS_Build_Version: '210'
+  HZOS_Display_Name: 2.10.0
+  SystemUX_Version: 210.0.0.232.904.1151410013
+  VrShell_Version: 210.0.0.804.539.1151380913
+  SystemUtilities_Version: 118.0.0.19.661.741003517
+  sha256: 124e76516db66ff0ed6fd11c30d2d1cd9f60426c7acfdb6a2acb53d5f7218257
 - Build_Date: Sat Dec  7 18:07:54 PST 2019
   Build_Date_UTC: '1575770874'
   Codename: monterey
@@ -8643,6 +8657,20 @@
   VrShell_Version: 210.0.0.745.539.1147529127
   SystemUtilities_Version: 118.0.0.19.661.741003517
   sha256: 0e902cc2931e2de3a87e91a55989072c161bc564228db0c95a496b316a72e072
+- name: QPro_51583910032700340
+  OS_Version: UP1A.231005.007.A1
+  Incremental: '51583910032700340'
+  Fingerprint: oculus/seacliff/seacliff:14/UP1A.231005.007.A1/51583910032700340:user/abl_signing_keys:release,amss_signing_keys:release,release-keys
+  Model: Quest Pro
+  Codename: seacliff
+  Build_Date: Wed Dec 30 22:10:38 PST 2026
+  Build_Date_UTC: '1798697438'
+  VROS_Build_Version: '210'
+  HZOS_Display_Name: 2.10.0
+  SystemUX_Version: 210.0.0.232.904.1151410013
+  VrShell_Version: 210.0.0.807.539.1151587328
+  SystemUtilities_Version: 118.0.0.19.661.741003517
+  sha256: d8ba1290024b5336c7f9a8d5ab78c5bf7490d600084d323408f81ac39cbf8f52
 - name: q2_51584880050400150
   Codename: hollywood
   Model: Quest 2
@@ -10694,6 +10722,20 @@
   VrShell_Version: 210.0.0.745.539.1147529127
   SystemUtilities_Version: 118.0.0.19.661.741003517
   sha256: eb1f86dc43122742cbc5b4327a20c395360afacf49bacd64a1b9aec5873c6df9
+- name: q2_52371960032600150
+  OS_Version: UP1A.231005.007.A1
+  Incremental: '52371960032600150'
+  Fingerprint: oculus/hollywood/hollywood:14/UP1A.231005.007.A1/52371960032600150:user/abl_signing_keys:release,amss_signing_keys:release,release-keys
+  Model: Quest 2
+  Codename: hollywood
+  Build_Date: Wed Dec 30 19:59:39 PST 2026
+  Build_Date_UTC: '1798689579'
+  VROS_Build_Version: '210'
+  HZOS_Display_Name: 2.10.0
+  SystemUX_Version: 210.0.0.232.904.1151410013
+  VrShell_Version: 210.0.0.806.539.1151523350
+  SystemUtilities_Version: 118.0.0.19.661.741003517
+  sha256: 8f2cb7a12b0ccc37467089bf2b3f726a230bdd1af957619e59723ae22166adf4
 - name: q3_52433670017700520
   OS_Version: UP1A.231005.007.A1
   Incremental: '52433670017700520'
@@ -11072,6 +11114,20 @@
   VrShell_Version: 210.0.0.745.539.1147529127
   SystemUtilities_Version: 118.0.0.19.661.741003517
   sha256: 995fb141e1068a4ff170c4ff34365ed777bade43ca542358705ccd3a67cabd1c
+- name: q3_53145330047400520
+  OS_Version: UP1A.231005.007.A1
+  Incremental: '53145330047400520'
+  Fingerprint: oculus/eureka/eureka:14/UP1A.231005.007.A1/53145330047400520:user/abl_signing_keys:release,amss_signing_keys:release,release-keys
+  Model: Quest 3
+  Codename: eureka
+  Build_Date: Wed Dec 30 15:30:45 PST 2026
+  Build_Date_UTC: '1798673445'
+  VROS_Build_Version: '210'
+  HZOS_Display_Name: 2.10.0
+  SystemUX_Version: 210.0.0.232.904.1151410013
+  VrShell_Version: 210.0.0.804.539.1151380913
+  SystemUtilities_Version: 118.0.0.19.661.741003517
+  sha256: afcad0a9588f22c767f2ee6bc5e2f73cbcbbcaec89fc9904d3dacba18ac985a9
 - name: greatwhite_54940170441600080
   Incremental: '54940170441600080'
   Fingerprint: Meta/greatwhite/greatwhite:14/UKQ1.241029.001/54940170441600080:user/release-keys
